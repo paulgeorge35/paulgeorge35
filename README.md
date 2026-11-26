@@ -2,15 +2,15 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 19 January 2025 - To: 15 November 2026
+From: 19 January 2025 - To: 25 November 2026
 
-Total Time: 1115 hrs 54 mins
+Total Time: 1116 hrs 38 mins
 
-TSX                        535 hrs 9 mins        >>>>>>>>>>>>-------------   47.97 %
-Typescript                 332 hrs 51 mins       >>>>>>>------------------   29.83 %
-Json                       68 hrs 1 mins         >>-----------------------   06.10 %
+TSX                        535 hrs 9 mins        >>>>>>>>>>>>-------------   47.94 %
+Typescript                 333 hrs 5 mins        >>>>>>>------------------   29.84 %
+Json                       68 hrs 6 mins         >>-----------------------   06.10 %
 Unknown                    31 hrs 16 mins        >------------------------   02.80 %
-Bash                       23 hrs 13 mins        >------------------------   02.08 %
+Bash                       23 hrs 33 mins        >------------------------   02.11 %
 ```
 
 <!--END_SECTION:waka-->
