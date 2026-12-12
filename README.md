@@ -4,10 +4,10 @@
 ```rust
 From: 19 January 2025 - To: 11 December 2026
 
-Total Time: 1118 hrs 16 mins
+Total Time: 1118 hrs 13 mins
 
-TSX                        535 hrs 35 mins       >>>>>>>>>>>>-------------   47.90 %
-Typescript                 333 hrs 14 mins       >>>>>>>------------------   29.80 %
+TSX                        535 hrs 35 mins       >>>>>>>>>>>>-------------   47.91 %
+Typescript                 333 hrs 14 mins       >>>>>>>------------------   29.81 %
 Json                       68 hrs 37 mins        >>-----------------------   06.14 %
 Unknown                    31 hrs 17 mins        >------------------------   02.80 %
 Bash                       23 hrs 48 mins        >------------------------   02.13 %
